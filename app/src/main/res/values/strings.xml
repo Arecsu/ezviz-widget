@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EZVIZ Widget</string>
+    <string name="widget_description">Toggle EZVIZ camera security features</string>
+
+    <!-- Login -->
+    <string name="login_title">EZVIZ Widget</string>
+    <string name="login_subtitle">Sign in to manage your cameras</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_sign_in">Sign In</string>
+    <string name="login_show_password">Show password</string>
+    <string name="login_hide_password">Hide password</string>
+
+    <!-- Camera list -->
+    <string name="cameras_title">Your Cameras</string>
+    <string name="cameras_save">Save</string>
+    <string name="cameras_saved">Cameras saved</string>
+    <string name="cameras_empty">No cameras found</string>
+    <string name="cameras_widget_name">Widget name</string>
+    <string name="cameras_load_error">Failed to load cameras: %1$s</string>
+
+    <!-- Widget config -->
+    <string name="config_select_camera">Select Camera</string>
+    <string name="config_no_cameras">No cameras configured</string>
+    <string name="config_no_cameras_hint">Open the EZVIZ Widget app first to set up your cameras.</string>
+
+    <!-- Widget -->
+    <string name="widget_armed">Armed</string>
+    <string name="widget_disarmed">Disarmed</string>
+    <string name="widget_sound_on">Sound</string>
+    <string name="widget_sound_off">Sound</string>
+    <string name="widget_light_on">Light</string>
+    <string name="widget_light_off">Light</string>
+    <string name="widget_refresh">Refresh</string>
+</resources>

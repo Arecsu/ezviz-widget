@@ -1,0 +1,19 @@
+# Signing
+*.jks
+*.keystore
+local.properties
+
+# Build
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+
+# Temp
+tmp/
+
+# OS
+.DS_Store
